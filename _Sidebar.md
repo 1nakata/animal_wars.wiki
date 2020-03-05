@@ -1,5 +1,5 @@
 [Wiki Home](https://github.com/1nakata/animal_wars/wiki)
-1. [[Game Design | Game Design]]
+1. [[Game Design Doc | Game Design]]
 - Player
   - Sub Item Page 1
   - Sub Item Page 2
