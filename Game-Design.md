@@ -1,7 +1,7 @@
 # Game Design Document - Animal Wars
 
 ## Overview
-Animal Wars is a tower defense game for Mobile, defend your brigade in the trenches to prevent the invading forces from coming in.
+Animal Wars is a **side-scroll character adventure game** for Mobile, defend your brigade in the trenches to prevent the invading forces from coming in.
 
 ## Premise
 Animal Wars is Animal (Fur) set in WW1 era with a fantasy twist. The Sharp Wolf Brigade, are gaining power as they want to dominate. The Region.
