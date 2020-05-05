@@ -1,6 +1,6 @@
 [Wiki Home](https://github.com/1nakata/animal_wars/wiki)
-1. [[Game Design Doc | Game Design]]
-  - [[Overview | Game-Design#overview ]]
+1. [[Game Design Summary | Game Design Overview]]
+  - [[Overview | Game Design Overview#overview ]]
   - 
   - Themes
   - Mechanics Overview
